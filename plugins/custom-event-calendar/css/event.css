@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body {
+    font-family: "Poppins", sans-serif;
+}
+#prowp-calendar {
+    margin: 40px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.fc-loading {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
+
+.prowp-calendar-event-title {
+    color: white;
+}
+
+.prowp-calendar-event-description {
+    font-size: 0.85em;
+    color: #fff;
+}
+
+.fc-event {
+    border: none !important;
+    padding: 10px;
+    background-color: #16cc98 !important;
+    cursor: pointer;
+}
+
+.fc-event:hover {
+    opacity: 0.9;
+}
+
+.fc-toolbar {
+    margin-bottom: 1em;
+}
+
+@media screen and (max-width: 768px) {
+    .fc-toolbar {
+        flex-direction: column;
+    }
+    
+    .fc-toolbar-chunk {
+        margin-bottom: 10px;
+    }
+}
+
+.prowp-events-fullwidth-container {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-top: 20px;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    background: #fff;
+    padding: 40px 0;
+}
+
+.prowp-events-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 3fr));
+    gap: 30px;
+    max-width: var(--wp--style--global--content-size);
+    padding:  0 var(--wp--style--root--padding-left);
+}
+
+.prowp-event {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 100%;
+    padding: 8px;
+    box-shadow: 0 0 20px 0 rgba(0,0,0,0.3);
+}
+
+.prowp-event-image {
+    height: 250px;
+    /* overflow: hidden; */
+    width: 100%;
+    border-radius: 8px;
+}
+
+.prowp-event-title {
+    margin: 0 0 10px 0;
+    font-size: 1.4em;
+    color: #333;
+}
+
+.prowp-event-description {
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.prowp-event-dates {
+    margin-bottom: 20px;
+}
+
+.prowp-event-date {
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.prowp-event-date strong {
+    color: #333;
+}
+
+.prowp-event-button {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: #4b6ea8;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.prowp-event-button:hover {
+    background-color: #3a5a8a;
+}
+
+.prowp-no-events,
+.prowp-error {
+    text-align: center;
+    padding: 30px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    color: #666;
+}
+
+.home_button_layout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    text-decoration: none;
+    color: #fff;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+.home_button {
+    padding: 10px;
+    margin: auto;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #fff;
+}
+.event-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 2fr));
+    gap: 10px;
+}
+.card {
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card__image {
+    object-fit: cover;
+    width: 100%;
+    border-radius: 8px;
+     height:180px;
+}
+.card__buttons--edit, .card__buttons--delete {
+    padding: 10px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 8px;
+    width: 120px;
+    cursor: pointer;
+}
+.card__buttons a{
+    text-decoration: none;
+    color: #fff;
+}
+.card__buttons {
+    margin-top: 10px;
+}
+.form {
+    background-color: #fff;
+    width: 50%;
+    padding: 15px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+.form h1 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+}
+.form__data {
+    margin-top: 8px;
+}
+.form__data input {
+    padding: 8px;
+    margin-top: 8px;
+    font-size: 14px;
+}
+.form__data label {
+    font-size: 16px;
+}
+.form .button {
+    padding: 8px;
+    width: 100%;
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .form {
+        width: 100%;
+    }
+}

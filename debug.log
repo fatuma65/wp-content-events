@@ -1,0 +1,91 @@
+[31-Mar-2025 19:49:21 UTC] PHP Warning:  wp_update_plugins(): An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href="https://wordpress.org/support/forums/">support forums</a>. (WordPress could not establish a secure connection to WordPress.org. Please contact your server administrator.) in C:\xampp\htdocs\events-calendar\wp-includes\functions.php on line 6114
+[31-Mar-2025 20:01:06 UTC] PHP Parse error:  syntax error, unexpected token "function" in C:\xampp\htdocs\events-calendar\wp-content\plugins\custom-event-calendar\custom-events-calendar.php on line 366
+[31-Mar-2025 20:12:47 UTC] update event with event ID: 124
+[31-Mar-2025 20:12:47 UTC] Event ID: 124
+[31-Mar-2025 20:13:06 UTC] update event with event ID: 124
+[31-Mar-2025 20:13:06 UTC] Event ID: 124
+[31-Mar-2025 20:14:37 UTC] update event with event ID: 23
+[31-Mar-2025 20:14:37 UTC] Event ID: 23
+[31-Mar-2025 20:26:34 UTC] http://localhost/events-calendar/events/africas-talking-event/
+[31-Mar-2025 20:26:34 UTC] http://localhost/events-calendar/events/ndere-cultural-events/
+[31-Mar-2025 20:32:29 UTC] http://localhost/events-calendar/events/africas-talking-event/
+[31-Mar-2025 20:32:29 UTC] http://localhost/events-calendar/events/ndere-cultural-events/
+[31-Mar-2025 20:32:40 UTC] http://localhost/events-calendar/events/africas-talking-event/
+[31-Mar-2025 20:32:40 UTC] http://localhost/events-calendar/events/ndere-cultural-events/
+[31-Mar-2025 20:34:05 UTC] http://localhost/events-calendar/events/africas-talking-event/
+[31-Mar-2025 20:34:05 UTC] http://localhost/events-calendar/events/ndere-cultural-events/
+[31-Mar-2025 20:38:07 UTC] Missing required field for event creation
+[31-Mar-2025 20:38:31 UTC] PHP Warning:  Undefined array key "file" in C:\xampp\htdocs\events-calendar\wp-content\plugins\query-monitor\dispatchers\Html.php on line 1022
+[31-Mar-2025 20:38:31 UTC] PHP Warning:  Undefined array key "line" in C:\xampp\htdocs\events-calendar\wp-content\plugins\query-monitor\dispatchers\Html.php on line 1022
+[31-Mar-2025 20:38:58 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[31-Mar-2025 20:38:58 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[31-Mar-2025 20:39:08 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[31-Mar-2025 20:39:08 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[31-Mar-2025 20:39:33 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[31-Mar-2025 20:39:33 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[31-Mar-2025 21:07:07 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[31-Mar-2025 21:07:07 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[31-Mar-2025 21:07:16 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[31-Mar-2025 21:07:16 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[31-Mar-2025 21:08:20 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[31-Mar-2025 21:08:20 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[31-Mar-2025 21:11:12 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[31-Mar-2025 21:11:12 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[31-Mar-2025 21:11:51 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[31-Mar-2025 21:11:51 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[31-Mar-2025 21:12:00 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[31-Mar-2025 21:12:00 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[31-Mar-2025 21:22:03 UTC] Missing required field for event creation
+[31-Mar-2025 21:27:08 UTC] Missing required field for event creation
+[31-Mar-2025 21:29:39 UTC] Missing required field for event creation
+[31-Mar-2025 21:31:41 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[31-Mar-2025 21:31:41 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[31-Mar-2025 21:31:41 UTC] Event idhttp://localhost/events-calendar/events/team-meeting/
+[01-Apr-2025 06:20:54 UTC] PHP Warning:  wp_version_check(): An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href="https://wordpress.org/support/forums/">support forums</a>. (WordPress could not establish a secure connection to WordPress.org. Please contact your server administrator.) in C:\xampp\htdocs\events-calendar\wp-includes\functions.php on line 6114
+[01-Apr-2025 06:20:55 UTC] PHP Warning:  wp_update_plugins(): An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href="https://wordpress.org/support/forums/">support forums</a>. (WordPress could not establish a secure connection to WordPress.org. Please contact your server administrator.) in C:\xampp\htdocs\events-calendar\wp-includes\functions.php on line 6114
+[01-Apr-2025 06:20:55 UTC] PHP Warning:  wp_update_themes(): An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href="https://wordpress.org/support/forums/">support forums</a>. (WordPress could not establish a secure connection to WordPress.org. Please contact your server administrator.) in C:\xampp\htdocs\events-calendar\wp-includes\functions.php on line 6114
+[01-Apr-2025 06:22:23 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[01-Apr-2025 06:22:24 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[01-Apr-2025 06:22:24 UTC] Event idhttp://localhost/events-calendar/events/team-meeting/
+[01-Apr-2025 06:33:38 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[01-Apr-2025 06:33:38 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[01-Apr-2025 06:33:38 UTC] Event idhttp://localhost/events-calendar/events/team-meeting/
+[01-Apr-2025 06:35:15 UTC] Missing required field for event creation
+[01-Apr-2025 06:35:15 UTC] Missing required field for event creation
+[01-Apr-2025 07:04:06 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[01-Apr-2025 07:04:06 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[01-Apr-2025 07:04:06 UTC] Event idhttp://localhost/events-calendar/events/team-meeting/
+[01-Apr-2025 07:04:48 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[01-Apr-2025 07:04:48 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[01-Apr-2025 07:04:48 UTC] Event idhttp://localhost/events-calendar/events/team-meeting/
+[01-Apr-2025 07:05:44 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[01-Apr-2025 07:05:44 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[01-Apr-2025 07:05:44 UTC] Event idhttp://localhost/events-calendar/events/team-meeting/
+[01-Apr-2025 07:06:21 UTC] Missing required field for event creation
+[01-Apr-2025 07:08:09 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[01-Apr-2025 07:08:09 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[01-Apr-2025 07:08:09 UTC] Event idhttp://localhost/events-calendar/events/team-meeting/
+[01-Apr-2025 07:08:09 UTC] Event idhttp://localhost/events-calendar/events/students-graduation/
+[01-Apr-2025 07:08:55 UTC] update event with event ID: 124
+[01-Apr-2025 07:08:55 UTC] Event ID: 124
+[01-Apr-2025 07:10:13 UTC] Deleted Successfully
+[01-Apr-2025 07:10:13 UTC] Invalid event
+[01-Apr-2025 07:10:55 UTC] Missing required field for event creation
+[01-Apr-2025 07:26:27 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[01-Apr-2025 07:26:27 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[01-Apr-2025 07:26:27 UTC] Event idhttp://localhost/events-calendar/events/students-graduation/
+[01-Apr-2025 07:26:35 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[01-Apr-2025 07:26:35 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[01-Apr-2025 07:26:35 UTC] Event idhttp://localhost/events-calendar/events/students-graduation/
+[01-Apr-2025 07:31:30 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[01-Apr-2025 07:31:30 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[01-Apr-2025 07:31:30 UTC] Event idhttp://localhost/events-calendar/events/students-graduation/
+[01-Apr-2025 07:36:59 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[01-Apr-2025 07:36:59 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[01-Apr-2025 07:36:59 UTC] Event idhttp://localhost/events-calendar/events/students-graduation/
+[01-Apr-2025 07:38:54 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[01-Apr-2025 07:38:54 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[01-Apr-2025 07:38:54 UTC] Event idhttp://localhost/events-calendar/events/students-graduation/
+[01-Apr-2025 07:56:35 UTC] Event idhttp://localhost/events-calendar/events/africas-talking-event/
+[01-Apr-2025 07:56:35 UTC] Event idhttp://localhost/events-calendar/events/ndere-cultural-events/
+[01-Apr-2025 07:56:35 UTC] Event idhttp://localhost/events-calendar/events/students-graduation/

@@ -1,0 +1,82 @@
+/*
+Theme Name: Twenty Twenty Four Child
+Theme URI: https://wordpress.org/themes/twentytwentyfour/
+Author: Namale Fatuma
+Author URI: https://namalefatuma.com
+Description: Child theme for twenty twenty four
+Version: 1.0
+Template: twentytwentyfour
+Licence: GPL2
+*/
+
+/* Styles from the parent theme */
+@import url('../twentytwentyfour/style.css');
+.wp-block-group.alignwide.has-base-background-color.has-background {
+    padding-top: 10px !important;
+    padding-bottom: 0 !important;
+}
+.header {
+    background-color: orchid;
+    
+}
+.home-background {
+    background-image: url('http://localhost/events-calendar/wp-content/uploads/2025/03/pexels-pixabay-433452-1.jpg');
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    color: #fff;
+}
+.home-background::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    z-index: 0;
+}
+.home-background header {
+    color: #fff; 
+    text-align: center;
+    z-index: 1;
+    color: #000;
+}   
+ .home-background .content {
+    position: relative;
+    z-index: 1;
+    color: #fff;
+}
+.content h1 {
+    color: #fff;
+}
+.content a {
+    color: #fff;
+}
+.wp-block-button__link {
+    background-color: orange;
+}
+.rsvp-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0;
+    padding: 30px;
+}
+.container-rsvp {
+    width: 100%;
+}
+.rsvp-container img {
+    width: 100%;
+    margin-top: 20px;
+}
+
+footer {
+    background-color: #fff;
+}
+
+@media screen and (max-width: 768px) {
+    .rsvp-container {
+        flex-direction: column;
+    }
+}
