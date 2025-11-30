@@ -22,92 +22,41 @@ if (! function_exists('esc_html_x')) {
 	die('WordPress is not loaded properly!');
 }
 
-// echo do_shortcode('[custom_button url="#" color="red" text="Test Button"]');
-function twentytwentyfour_child_register_patterns()
-{
-	// if (function_exists('unregister_block_pattern')) {
-	// 	// unregister_block_pattern('twentytwentyfour/banner-hero');
-	// 	// unregister_block_pattern('twentytwentyfour/footer');
-	// 	// unregister_block_pattern('twentytwentyfour/');
-	// }
+function childtheme_register_patterns() {
 
-	register_block_pattern(
-		'twentytwentyfour-child/banner-hero',
-		array(
-			'title' => __('Hero Section', 'twentytwentyfour-child'),
-			'description' => _x('A hero section with a title, a paragraph, CTA button and an image', 'Block pattern description', 'twentytwentyfour-child'),
-			'content' => do_shortcode(file_get_contents(get_stylesheet_directory() . '/patterns/banner-hero.php')),
-			'categories' => array('banner', 'call-to-action', 'featured')
-		)
-	);
+    // Folder where your pattern files live
+    $patterns_folder = get_stylesheet_directory() . '/patterns/';
 
-	register_block_pattern(
-		'twentytwentyfour-child/event-hero',
-		array(
-			'title' => __('Custom Event Template', 'twentytwentyfour-child'),
-			'description' => _x('A section holding the child template', 'Block pattern description', 'twentytwentyfour-child'),
-			'content' => file_get_contents(get_stylesheet_directory() . '/patterns/events.php'),
-		)
-	);
-	register_block_pattern(
-		'twentytwentyfour-child/footer',
-		array(
-			'title' => __('Custom footer', 'twentytwentyfour-child'),
-			'description' => _x('Footer with colophon, 4 columns', 'Block pattern description', 'twentytwentyfour-child'),
-			'content' => file_get_contents(get_stylesheet_directory() . '/patterns/footer.php'),
-			'categories' => array('footer', 'featured')
-		)
-	);
-	register_block_pattern(
-		'twentytwentyfour-child/template-event-business',
-		array(
-			'title' => __(' Business Event Template', 'twentytwentyfour-child'),
-			'description' => _x('A section holding the child template', 'Block pattern description', 'twentytwentyfour-child'),
-			'content' => file_get_contents(get_stylesheet_directory() . '/patterns/template-event-business.php'),
-		)
-	);
-	register_block_pattern(
-		'twentytwentyfour-child/template-home-business',
-		array(
-			'title' => __(' Business Home Template', 'twentytwentyfour-child'),
-			'description' => _x('Custom pattern for the home page', 'Block pattern description', 'twentytwentyfour-child'),
-			'content' => file_get_contents(get_stylesheet_directory() . '/patterns/template-home-business.php'),
-		)
-	);
-	register_block_pattern(
-		'twentytwentyfour-child/page-home-business',
-		array(
-			'title' => __(' Page Home Template', 'twentytwentyfour-child'),
-			'description' => _x('Custom pattern for the home', 'Block pattern description', 'twentytwentyfour-child'),
-			'content' => file_get_contents(get_stylesheet_directory() . '/patterns/page-home-business.php'),
-		)
-	);
-	register_block_pattern(
-		'twentytwentyfour-child/template-calendar-business',
-		array(
-			'title' => __(' Business Calendar Template', 'twentytwentyfour-child'),
-			'description' => _x('A section holding the child template', 'Block pattern description', 'twentytwentyfour-child'),
-			'content' => file_get_contents(get_stylesheet_directory() . '/patterns/template-calendar-business.php'),
-		)
-	);
-	register_block_pattern(
-		'twentytwentyfour-child/calendar',
-		array(
-			'title' => __('Calendar Template', 'twentytwentyfour-child'),
-			'description' => _x('A section holding the child template', 'Block pattern description', 'twentytwentyfour-child'),
-			'content' => file_get_contents(get_stylesheet_directory() . '/patterns/calendar.php'),
-		)
-	);
-	register_block_pattern(
-		'twentytwentyfour-child/cta-rsvp',
-		array(
-			'title' => __('RSVP template', 'twentytwentyfour-child'),
-			'description' => _x('A section holding the child template', 'Block pattern description', 'twentytwentyfour-child'),
-			'content' => file_get_contents(get_stylesheet_directory() . '/patterns/cta-rsvp.php'),
-		)
-	);
+    // Loop through all .php files in that folder
+    foreach (glob($patterns_folder . '*.php') as $pattern_file) {
+
+        // Get slug from the filename (ex: "banner-hero")
+        $slug = basename($pattern_file, '.php');
+
+        // --- Execute PHP inside the pattern file ---
+        ob_start();
+        include $pattern_file;
+        $content = ob_get_clean();
+
+        // Read the file header comment to get the "Title:"
+        $file_text = file_get_contents($pattern_file);
+        preg_match('/Title:\s*(.+)/', $file_text, $title_match);
+        $title = $title_match[1] ?? ucfirst($slug);
+
+        // Register the block pattern
+        register_block_pattern(
+            "twentytwentyfour-child/$slug",
+            [
+                'title'   => $title,
+                'content' => $content,
+            ]
+        );
+    }
 }
-add_action('init', 'twentytwentyfour_child_register_patterns');
+add_action('init', 'childtheme_register_patterns');
+
+add_action('init', 'childtheme_register_patterns');
+
 
 function twentytwentyfour_child_setup()
 {
@@ -131,12 +80,6 @@ function enqueue_parent_script()
 	wp_enqueue_style('parent-style', get_template_directory_uri() . '/style.css');
 }
 add_action('wp_enqueue_scripts', 'enqueue_parent_script');
-
-
-// function convert_to_uppercase ($title, $post_id) {
-// 	return strtoupper($title);
-// }
-// add_filter('prowp_event_title', 'convert_to_uppercase', 10, 2);
 
 function customize_thumbnail($thumbnail, $post_id)
 {

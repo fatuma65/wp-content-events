@@ -114,13 +114,11 @@ add_action('save_post', 'prowp_save_event_meta_box');
 add_shortcode('events_calendar', 'events_shortcode');
 add_action('admin_menu', 'prowp_edit_event_page');
 add_action('admin_menu', 'event_admin_menu');
-// add_action('admin_menu', 'prowp_delete_event');
 add_action('wp_ajax_prowp_delete_event_content', 'prowp_delete_event_content');
 add_action('wp_ajax_prowp_calendar_events', 'prowp_get_events_from_database');
 add_action('wp_ajax_nopriv_prowp_calendar_events', 'prowp_get_events_from_database');
 add_action('admin_menu', 'prowp_add_settings_menu');
 add_action('admin_init', 'register_event_settings');
-// add_action('admin_init', 'register_event_settings');
 add_action('admin_menu', 'prowp_add_calendar_submenu');
 add_shortcode('calendar_events', 'prowp_display_calendar');
 add_shortcode('custom_button', 'button_shortcode');
@@ -149,7 +147,6 @@ function prowp_register_events_type()
         'supports' => array('title', 'author', 'thumbnail', 'custom_fields'),
         'capability_type' => 'post',
         'has_archive' => false,
-        // 'taxonomies' => array('category', 'post_tag'),
         'exclude_from_search' => false,
         'show_in_rest' => true
     );
@@ -279,7 +276,6 @@ function events_shortcode($atts)
                 // allow the title to be modified before sending it to the browser or database
                 $title = apply_filters('prowp_event_title', $event->post_title, $post_id);
                 $link = get_the_permalink($post_id);
-                error_log('Event id'. $link);
                 // get the start date from the custom field stored already.
                 $start_date = get_post_meta($post_id, '_prowp_start_date', true);
                 $end_date = get_post_meta($post_id, '_prowp_end_date', true);
@@ -308,7 +304,6 @@ function events_shortcode($atts)
                     }
                     echo '</div>';
 
-                    
                     echo do_shortcode("[custom_button text='View Details' color='orange' url='$link']");
 
                     echo '</div>';
@@ -362,7 +357,8 @@ function event_admin_menu()
     );
 }
 
-function event_admin_page() {
+function event_admin_page()
+{
     echo '<h1>Manage Events</h1>';
 }
 function event_admin_pages()
@@ -381,7 +377,7 @@ function event_admin_pages()
             $end_date = get_post_meta($post_id, '_prowp_end_date', true);
             $description = get_post_meta($post_id, '_prowp_description', true);
 
-            ?>
+    ?>
             <div class="card">
                 <img class="card__image" src="<?php echo esc_url(get_the_post_thumbnail_url($event->ID)); ?>" alt="Image from <?php get_the_author(); ?>">
                 <div class="card__body">
@@ -472,9 +468,6 @@ function prowp_update_event()
 }
 function prowp_edit_submenu_page()
 {
-    error_log('update event with event ID: ' . ($_GET['event_id'] ?? 'MISSING'));
-    error_log('Event ID: ' . $_GET['event_id']);
-
     // get the event ID and turn it into a integer
     $event_id = intval($_GET['event_id']);
     $event = get_post($event_id);
@@ -509,7 +502,6 @@ function prowp_edit_submenu_page()
                         name="event_description"
                         id="event_description"
                         value="<?php echo esc_attr($event_description); ?>">
-                    <!-- value="<php echo isset($event_options['event_description']) ? esc_attr($event_options['event_description']) : ''; ?>"> -->
                 </div>
                 <div style="display: flex; flex-direction:column;" class="form__data">
                     <label for="start_date">Start Date</label>
@@ -524,7 +516,6 @@ function prowp_edit_submenu_page()
                         name="end_date" id="end_date"
                         value="<?php echo esc_attr($event_end_date); ?>">
                 </div>
-                <!-- <php echo do_shortcode('[custom_button text="Update Event" color="orange" url="" id="updateEvent"]') ?> -->
                 <button type="submit" id="updateEvent" class="button button-primary">Update Event</button>
             </form>
         </div>
@@ -559,12 +550,12 @@ function prowp_delete_event_content()
     // if event ID is set, turn it into an integer otherwise return 0
     $event_id  = isset($_POST['event_id']) ? intval($_POST['event_id']) : 0;
     if (!$event_id) {
-        error_log('Inavlid Event ID');
+        // error_log('Inavlid Event ID');
     }
     $event = get_post($event_id);
 
     if (!$event || $event->post_type != 'event') {
-        error_log('Invalid event');
+        // error_log('Invalid event');
         wp_send_json_error(['message' => 'Invalid event']);
     }
 
@@ -573,12 +564,10 @@ function prowp_delete_event_content()
 
     // if its successfully deleted, send a message.
     if ($deleted) {
-        error_log('Deleted Successfully');
         wp_send_json_success(['message' => 'Event deleted successfully']);
         return;
     } else {
         wp_send_json_error(['message' => 'Error deleting event']);
-        error_log('error deleting event');
     }
 
     wp_die();
@@ -632,14 +621,6 @@ function register_event_settings()
         'event-settings',
         'prowp_event_display_section'
     );
-
-    // add_settings_field(
-    //     'prowp_date_format',
-    //     'Date Format',
-    //     'prowp_date_format_callback',
-    //     'event-settings',
-    //     'prowp_event_display_section'
-    // );
 }
 
 function prowp_event_display_section_callback()
@@ -652,12 +633,6 @@ function prowp_show_past_events_callback()
     $show_past_events = isset($options['show_past_events']) ? $options['show_past_events'] : 0;
     echo '<input type="checkbox" name="event-options-group[show_past_events]" value="1" ' . checked($show_past_events, 1, false) . '>';
 }
-// function prowp_date_format_callback()
-// {
-//     $options = get_option('event-options-group');
-//     $date_format = isset($options['date_format']) ? $options['date_format'] : 'F, j, Y g:i a';
-//     echo '<input type="text" name="event-options-group[date_format]" value="1" ' . esc_attr($date_format) . '>';
-// }
 
 function prowp_add_calendar_submenu()
 {
@@ -686,7 +661,6 @@ function prowp_get_events_from_database()
         wp_send_json_success($events);
     } catch (Exception $error) {
         wp_send_json_error(['message' => 'Error fetching Events', 'error' => $error->getMessage()]);
-        error_log($error);
     }
 
     wp_die();

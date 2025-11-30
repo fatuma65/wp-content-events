@@ -17,9 +17,6 @@
         <!-- wp:heading {"textAlign":"center","fontSize":"x-large","level":1} -->
         <h1 class="wp-block-heading has-text-align-center has-x-large-font-size">
             Discover <span style="color: orange;"> Events</span> Around You
-            <!-- <php echo esc_html_e('Hello World', 'twentytwentyfour-child') ?> -->
-            <!-- <php echo esc_html_x('A commitment to innovation and sustainability', 'Heading of the hero section', 'twentytwentyfour'); ?> -->
-            <!-- <php echo esc_html_x('This is a custom hero title i have created',  'Heading of the hero section', 'twentytwentyfour-child'); ?> -->
         </h1>
         <!-- /wp:heading -->
 
@@ -39,10 +36,8 @@
         <!-- <div style="height:0.6rem" aria-hidden="true" class="wp-block-spacer"></div> -->
         <!-- /wp:spacer -->
 
-        <?php echo do_shortcode('[custom_button url="http://localhost/events-calendar/events" color="orange" text="View Events"]') ?>
-        <a href="http://localhost/events-calendar/events" style="background-color: orange; padding: 10px; text-decoration: none; border-radius: 8px; margin: 0 auto; display: flex; width: 150px; justify-content: center;">Book a seat</a>
-        <!-- [custom_button url="http://localhost/events-calendar/events" color="orange" text="View Events"] -->
-
+        <!-- <php echo do_shortcode('[custom_button url="http://localhost:8888/events-calendar/events" color="orange" text="View Events"]') ?> -->
+        <a href="<?php echo site_url() . '/events'; ?>" style="background-color: orange; padding: 10px; text-decoration: none; border-radius: 8px; margin: 0 auto; display: flex; width: 150px; justify-content: center;">View Events</a>
     </div>
     <!-- /wp:group -->
 
@@ -50,11 +45,5 @@
     <!-- <div style="height:var(--wp--preset--spacing--30)" aria-hidden="true" class="wp-block-spacer"> -->
 </div>
 <!-- /wp:spacer -->
-
-<!-- wp:image {"align":"wide","sizeSlug":"full","linkDestination":"none","className":"is-style-rounded"} -->
-<!-- <figure class="wp-block-image alignwide size-full is-style-rounded">
-    <img src="<php echo esc_url(get_stylesheet_directory_uri() . '/assets/images/bakery1.jpg'); ?>" alt="<?php echo esc_attr('Made' . the_author()); ?>" />
-</figure> -->
-<!-- /wp:image -->
 </div>
 <!-- /wp:group -->
